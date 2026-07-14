@@ -1,0 +1,25 @@
+{
+    "type": "function",
+    "function": {
+        "name": "search_hotels",
+        "description": "Extracts filters and parameters to search for real hotel deals.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "destination": {"type": "string", "description": "City or country name"},
+                "check_in_date": {"type": "string", "description": "Format: YYYY-MM-DD"},
+                "check_out_date": {"type": "string", "description": "Format: YYYY-MM-DD"},
+                "guests_adults": {"type": "integer", "description": "Number of adults. Default is 1."},
+                "vibe_boutique": {"type": "boolean"},
+                "room_soundproofed": {"type": "boolean"},
+                "bathroom_rain_shower": {"type": "boolean"},
+                "room_size_min_sqm": {"type": "integer"},
+                "staff_languages": {
+                    "type": "array", 
+                    "items": {"type": "string"}
+                }
+            },
+            "required": ["destination", "check_in_date", "check_out_date", "guests_adults"]
+        }
+    }
+}

@@ -1,0 +1,31 @@
+User: I need something in May
+
+Assistant: I'd be happy to help you find a hotel. Could you please provide me with the destination city or country and the exact check-in and check-out dates in May that you're looking for?
+
+User: Hey! Going to Haarlem 15-18 Aug. I am traveling solo and looking for a 
+        quiet, cozy hotel — ideally something family-run or boutique, not a big 
+        chain. The room should be at least 30 square meters, with strong in-room 
+        Wi-Fi, a real double bed (not two twins pushed together), and good 
+        soundproofing — I hate hearing hallway noise or the bar downstairs. 
+        I’d love a rain shower, some floor space to stretch or do yoga, and a 
+        reading light on both sides of the bed. Bonus points if there’s a 
+        coworking-style lounge or reading room with natural light. 
+        Staff speaking English or Dutch would be great!
+
+[SYSTEM] Виклик бекенду з фільтрами:
+{
+  "bathroom_rain_shower": true,
+  "check_in_date": "2024-08-15",
+  "check_out_date": "2024-08-18",
+  "destination": "Haarlem",
+  "guests_adults": 1,
+  "room_size_min_sqm": 30,
+  "room_soundproofed": true,
+  "staff_languages": [
+    "English",
+    "Dutch"
+  ],
+  "vibe_boutique": true
+}
+
+Assistant: I've found 38 hotels in Haarlem that match your preferences. Would you like me to provide more details about these options or narrow down the search based on additional criteria?
